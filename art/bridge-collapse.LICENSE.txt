@@ -1,0 +1,6 @@
+bridge-collapse.wav · BridgeGame 04M
+Source: 75 CC0 breaking / falling / hit sfx by rubberduck
+https://opengameart.org/content/75-cc0-breaking-falling-hit-sfx
+CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/
+bfh1_wood_breaking_03.ogg, bfh1_falling_04.ogg, bfh1_breaking_01.ogg, bfh1_rock_falling_03.ogg
+Edited, slowed, layered, filtered and faded to 1.8 s, mono PCM 24 kHz.
